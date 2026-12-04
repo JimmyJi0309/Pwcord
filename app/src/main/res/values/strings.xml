@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pwcord</string>
+
+    <!-- 列表 -->
+    <string name="list_add">新建命令片段</string>
+    <string name="list_more">更多</string>
+    <string name="list_about">关于</string>
+    <string name="list_empty_title">还没有命令片段</string>
+    <string name="list_empty_subtitle">点右下角 + 新建</string>
+    <string name="list_status_success">成功</string>
+    <string name="list_status_exit_non_zero">退出码非 0</string>
+    <string name="list_status_timeout">超时</string>
+    <string name="list_status_auth_failed">认证失败</string>
+    <string name="list_status_host_key_mismatch">主机密钥已变更</string>
+    <string name="list_status_network_error">网络错误</string>
+    <string name="list_status_running">正在执行</string>
+    <string name="list_menu_edit">编辑</string>
+    <string name="list_menu_copy_command">复制命令</string>
+    <string name="list_menu_delete">删除</string>
+    <string name="list_delete_title">删除片段</string>
+    <string name="list_delete_message">确定删除「%1$s」吗？此操作不可撤销。</string>
+    <string name="list_delete_confirm">删除</string>
+    <string name="list_delete_cancel">取消</string>
+    <string name="list_command_copied">已复制命令</string>
+    <string name="time_just_now">刚刚</string>
+    <string name="time_minutes_ago">%1$d 分钟前</string>
+    <string name="time_hours_ago">%1$d 小时前</string>
+    <string name="time_days_ago">%1$d 天前</string>
+
+    <!-- 结果页 -->
+    <string name="result_title">执行结果</string>
+    <string name="result_exit_code">退出码 %1$d</string>
+    <string name="result_copy">复制输出</string>
+    <string name="result_copied">已复制输出</string>
+    <string name="result_no_output">（无输出）</string>
+    <string name="result_stderr_label">错误输出</string>
+
+    <!-- 主机密钥 -->
+    <string name="host_key_unknown_title">确认主机密钥</string>
+    <string name="host_key_unknown_message">首次连接 %1$s。服务器提供的 %2$s 指纹为：\n\n%3$s\n\n请核对与服务器实际指纹一致后再信任。</string>
+    <string name="host_key_trust">信任并继续</string>
+    <string name="host_key_cancel">取消</string>
+    <string name="host_key_mismatch_title">主机密钥已变更</string>
+    <string name="host_key_mismatch_message">已信任的主机密钥已变更，可能存在中间人攻击。\n\n已信任：%1$s\n本次提供：%2$s\n\n已阻止本次连接。若确属服务器重装，请清除应用数据后重新信任。</string>
+    <string name="host_key_mismatch_confirm">知道了</string>
+
+    <!-- 编辑页 -->
+    <string name="editor_title_new">新建片段</string>
+    <string name="editor_title_edit">编辑片段</string>
+    <string name="editor_back">返回</string>
+    <string name="editor_save">保存</string>
+    <string name="editor_name">名称</string>
+    <string name="editor_name_placeholder">例如：重启 nginx</string>
+    <string name="editor_command">命令</string>
+    <string name="editor_command_placeholder">例如：systemctl restart nginx</string>
+    <string name="editor_host">主机</string>
+    <string name="editor_port">端口</string>
+    <string name="editor_username">用户名</string>
+    <string name="editor_auth_type">认证方式</string>
+    <string name="editor_auth_password">密码</string>
+    <string name="editor_auth_private_key">私钥</string>
+    <string name="editor_password">密码</string>
+    <string name="editor_password_saved_placeholder">已保存，留空则不修改</string>
+    <string name="editor_password_show">显示密码</string>
+    <string name="editor_password_hide">隐藏密码</string>
+    <string name="editor_choose_key">选择私钥文件</string>
+    <string name="editor_key_saved">已保存私钥</string>
+    <string name="editor_key_none">未选择</string>
+    <string name="editor_passphrase">passphrase（可选）</string>
+    <string name="editor_passphrase_saved_placeholder">已保存，留空则不修改</string>
+    <string name="editor_timeout">命令超时（秒）</string>
+    <string name="editor_timeout_support">范围 1–600</string>
+    <string name="editor_error_port">端口必须在 1–65535 之间</string>
+    <string name="editor_error_timeout">超时必须在 1–600 秒之间</string>
+    <string name="editor_error_password">密码认证需要填写密码</string>
+    <string name="editor_error_key">私钥认证需要选择私钥文件</string>
+    <string name="editor_error_key_read">无法读取所选文件</string>
+    <string name="editor_error_save">保存失败，请重试</string>
+    <string name="editor_discard_title">放弃修改？</string>
+    <string name="editor_discard_message">当前修改尚未保存。</string>
+    <string name="editor_discard_confirm">放弃</string>
+    <string name="editor_discard_cancel">继续编辑</string>
+
+    <!-- 关于页 -->
+    <string name="about_title">关于</string>
+    <string name="about_version">版本 %1$s</string>
+    <string name="about_description">点一下，在指定服务器上执行预存命令并显示输出。</string>
+    <string name="about_license">许可证：GPL-3.0</string>
+    <string name="about_view_license">查看 GPL-3.0 许可证全文</string>
+    <string name="about_source_title">源代码</string>
+    <string name="about_source_url" translatable="false">https://github.com/JimmyJi0309/Pwcord</string>
+    <string name="about_privacy_title">隐私</string>
+    <string name="about_privacy">本应用不收集、不上报任何数据。唯一的网络行为是你主动发起的、到你指定服务器的 SSH 连接。</string>
+    <string name="about_third_party_title">第三方库与许可</string>
+    <string name="about_third_party_body" translatable="false">AndroidX / Jetpack Compose — Apache License 2.0\nKotlin — Apache License 2.0\nmwiede/JSch — BSD 3-Clause License</string>
+    <string name="about_license_dialog_title">GNU General Public License v3.0</string>
+    <string name="about_close">关闭</string>
+    <string name="about_back">返回</string>
+
+    <!-- 通知 -->
+    <string name="notification_channel_name">命令执行状态</string>
+    <string name="notification_channel_description">显示正在执行与执行结果</string>
+    <string name="notification_preparing">正在准备执行</string>
+    <string name="notification_running_title">正在执行 %1$s</string>
+    <string name="notification_result_title">%1$s</string>
+    <string name="notification_success">执行成功</string>
+    <string name="notification_exit_non_zero">退出码 %1$d</string>
+    <string name="notification_timeout">执行超时</string>
+    <string name="notification_auth_failed">认证失败</string>
+    <string name="notification_host_key_unknown">需要确认主机密钥</string>
+    <string name="notification_host_key_unknown_detail">打开应用核对 SHA256 指纹</string>
+    <string name="notification_host_key_mismatch">主机密钥已变更</string>
+    <string name="notification_host_key_mismatch_detail">已阻止连接，打开应用查看详情</string>
+    <string name="notification_network_error">网络错误</string>
+    <string name="notification_no_output">（无输出）</string>
+
+    <!-- 错误 -->
+    <string name="error_missing_credentials">缺少可用的登录凭据</string>
+    <string name="error_unknown">执行失败</string>
+</resources>

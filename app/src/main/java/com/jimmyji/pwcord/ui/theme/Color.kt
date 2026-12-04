@@ -1,0 +1,62 @@
+package com.jimmyji.pwcord.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// 固定种子色：API 31+ 使用动态取色，低版本回退到由该色扩展的调色板。
+val SeedColor = Color(0xFF3F5AA6)
+
+// Light
+val LightPrimary = Color(0xFF3F5AA6)
+val LightOnPrimary = Color(0xFFFFFFFF)
+val LightPrimaryContainer = Color(0xFFDBE1FF)
+val LightOnPrimaryContainer = Color(0xFF00174B)
+val LightSecondary = Color(0xFF585E71)
+val LightOnSecondary = Color(0xFFFFFFFF)
+val LightSecondaryContainer = Color(0xFFDCE2F9)
+val LightOnSecondaryContainer = Color(0xFF151B2C)
+val LightTertiary = Color(0xFF725572)
+val LightOnTertiary = Color(0xFFFFFFFF)
+val LightTertiaryContainer = Color(0xFFFFD7F5)
+val LightOnTertiaryContainer = Color(0xFF29132B)
+val LightError = Color(0xFFBA1A1A)
+val LightOnError = Color(0xFFFFFFFF)
+val LightErrorContainer = Color(0xFFFFDAD6)
+val LightOnErrorContainer = Color(0xFF410002)
+val LightBackground = Color(0xFFFBF8FF)
+val LightOnBackground = Color(0xFF1B1B21)
+val LightSurface = Color(0xFFFBF8FF)
+val LightOnSurface = Color(0xFF1B1B21)
+val LightSurfaceVariant = Color(0xFFE2E1EC)
+val LightOnSurfaceVariant = Color(0xFF45464F)
+val LightOutline = Color(0xFF757780)
+
+// Dark
+val DarkPrimary = Color(0xFFB6C4FF)
+val DarkOnPrimary = Color(0xFF082E66)
+val DarkPrimaryContainer = Color(0xFF274585)
+val DarkOnPrimaryContainer = Color(0xFFDBE1FF)
+val DarkSecondary = Color(0xFFC0C6DD)
+val DarkOnSecondary = Color(0xFF293043)
+val DarkSecondaryContainer = Color(0xFF3F475A)
+val DarkOnSecondaryContainer = Color(0xFFDCE2F9)
+val DarkTertiary = Color(0xFFE0BBDD)
+val DarkOnTertiary = Color(0xFF412741)
+val DarkTertiaryContainer = Color(0xFF593D59)
+val DarkOnTertiaryContainer = Color(0xFFFFD7F5)
+val DarkError = Color(0xFFFFB4AB)
+val DarkOnError = Color(0xFF690005)
+val DarkErrorContainer = Color(0xFF93000A)
+val DarkOnErrorContainer = Color(0xFFFFDAD6)
+val DarkBackground = Color(0xFF131318)
+val DarkOnBackground = Color(0xFFE4E1E9)
+val DarkSurface = Color(0xFF131318)
+val DarkOnSurface = Color(0xFFE4E1E9)
+val DarkSurfaceVariant = Color(0xFF45464F)
+val DarkOnSurfaceVariant = Color(0xFFC6C6D0)
+val DarkOutline = Color(0xFF90909A)
+
+// 执行状态语义色（M3 没有 success 角色；超时用橙色）。
+val StatusSuccess = Color(0xFF2E7D32)
+val StatusSuccessDark = Color(0xFF81C784)
+val StatusTimeout = Color(0xFFE65100)
+val StatusTimeoutDark = Color(0xFFFFB74D)
