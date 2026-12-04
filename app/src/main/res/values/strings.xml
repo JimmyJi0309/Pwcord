@@ -85,15 +85,21 @@
     <!-- 关于页 -->
     <string name="about_title">关于</string>
     <string name="about_version">版本 %1$s</string>
-    <string name="about_description">点一下，在指定服务器上执行预存命令并显示输出。</string>
-    <string name="about_license">许可证：GPL-3.0</string>
-    <string name="about_view_license">查看 GPL-3.0 许可证全文</string>
+    <string name="about_description">一个快捷执行代码片段的安卓应用</string>
+    <string name="about_license">开源许可证</string>
+    <string name="about_gpl_link" translatable="false">GPL-3.0</string>
     <string name="about_source_title">源代码</string>
-    <string name="about_source_url" translatable="false">https://github.com/JimmyJi0309/Pwcord</string>
+    <string name="about_source_link" translatable="false">Github</string>
+    <string name="about_url_github" translatable="false">https://github.com/JimmyJi0309/Pwcord</string>
     <string name="about_privacy_title">隐私</string>
-    <string name="about_privacy">本应用不收集、不上报任何数据。唯一的网络行为是你主动发起的、到你指定服务器的 SSH 连接。</string>
+    <string name="about_privacy">本应用不收集，不上传任何数据。仅在用户执行代码片段时需要网络活动。</string>
     <string name="about_third_party_title">第三方库与许可</string>
-    <string name="about_third_party_body" translatable="false">AndroidX / Jetpack Compose — Apache License 2.0\nKotlin — Apache License 2.0\nmwiede/JSch — BSD 3-Clause License</string>
+    <string name="about_third_party_androidx" translatable="false">AndroidX / Jetpack Compose — Apache License 2.0</string>
+    <string name="about_third_party_kotlin" translatable="false">Kotlin — Apache License 2.0</string>
+    <string name="about_third_party_jsch" translatable="false">mwiede/JSch — BSD 3-Clause License</string>
+    <string name="about_url_androidx" translatable="false">https://developer.android.com/jetpack/androidx</string>
+    <string name="about_url_kotlin" translatable="false">https://kotlinlang.org</string>
+    <string name="about_url_jsch" translatable="false">https://github.com/mwiede/jsch</string>
     <string name="about_license_dialog_title">GNU General Public License v3.0</string>
     <string name="about_close">关闭</string>
     <string name="about_back">返回</string>

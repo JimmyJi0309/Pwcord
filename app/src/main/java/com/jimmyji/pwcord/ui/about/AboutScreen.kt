@@ -1,5 +1,6 @@
 package com.jimmyji.pwcord.ui.about
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -20,7 +21,6 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -30,6 +30,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalResources
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
@@ -42,6 +43,17 @@ import com.jimmyji.pwcord.R
 @Composable
 fun AboutScreen(onBack: () -> Unit) {
     var showLicense by remember { mutableStateOf(false) }
+    val uriHandler = LocalUriHandler.current
+
+    val githubUrl = stringResource(R.string.about_url_github)
+    val androidxUrl = stringResource(R.string.about_url_androidx)
+    val kotlinUrl = stringResource(R.string.about_url_kotlin)
+    val jschUrl = stringResource(R.string.about_url_jsch)
+
+    fun openUrl(url: String) {
+        // 没有可用浏览器时不要崩溃，保持页面可用。
+        runCatching { uriHandler.openUri(url) }
+    }
 
     Scaffold(
         topBar = {
@@ -86,16 +98,16 @@ fun AboutScreen(onBack: () -> Unit) {
             HorizontalDivider()
 
             Section(title = stringResource(R.string.about_license)) {
-                TextButton(onClick = { showLicense = true }) {
-                    Text(stringResource(R.string.about_view_license))
-                }
+                LinkText(
+                    text = stringResource(R.string.about_gpl_link),
+                    onClick = { showLicense = true },
+                )
             }
 
             Section(title = stringResource(R.string.about_source_title)) {
-                Text(
-                    text = stringResource(R.string.about_source_url),
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.primary,
+                LinkText(
+                    text = stringResource(R.string.about_source_link),
+                    onClick = { openUrl(githubUrl) },
                 )
             }
 
@@ -107,10 +119,20 @@ fun AboutScreen(onBack: () -> Unit) {
             }
 
             Section(title = stringResource(R.string.about_third_party_title)) {
-                Text(
-                    text = stringResource(R.string.about_third_party_body),
-                    style = MaterialTheme.typography.bodyMedium,
-                )
+                Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    LinkText(
+                        text = stringResource(R.string.about_third_party_androidx),
+                        onClick = { openUrl(androidxUrl) },
+                    )
+                    LinkText(
+                        text = stringResource(R.string.about_third_party_kotlin),
+                        onClick = { openUrl(kotlinUrl) },
+                    )
+                    LinkText(
+                        text = stringResource(R.string.about_third_party_jsch),
+                        onClick = { openUrl(jschUrl) },
+                    )
+                }
             }
         }
     }
@@ -120,16 +142,31 @@ fun AboutScreen(onBack: () -> Unit) {
     }
 }
 
+/** 小标题统一大一号（titleMedium），使用正文颜色而不是蓝色。 */
 @Composable
 private fun Section(title: String, content: @Composable () -> Unit) {
-    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
         Text(
             text = title,
-            style = MaterialTheme.typography.titleSmall,
-            color = MaterialTheme.colorScheme.primary,
+            style = MaterialTheme.typography.titleMedium,
+            color = MaterialTheme.colorScheme.onSurface,
         )
         content()
     }
+}
+
+/** 只有可跳转的链接才使用主色（蓝色），并且整行可点击。 */
+@Composable
+private fun LinkText(text: String, onClick: () -> Unit) {
+    Text(
+        text = text,
+        style = MaterialTheme.typography.bodyLarge,
+        color = MaterialTheme.colorScheme.primary,
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onClick)
+            .padding(vertical = 4.dp),
+    )
 }
 
 /** 本地 LICENSE 查看入口：读取 res/raw 中的 GPL-3.0 全文，不新增第 4 个导航屏幕。 */
