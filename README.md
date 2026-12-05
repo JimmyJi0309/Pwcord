@@ -2,6 +2,8 @@
 
 一个单功能的 Android 小工具：预编辑 SSH 命令片段并保存，**点击即可快捷执行片段**。
 
+<img width="1840" height="1172" alt="4a59cdb6e5969da900950c84c2c68e56" src="https://github.com/user-attachments/assets/293d6ea0-8efc-4452-a051-bc1b45c0acca" />
+
 ## 环境
 
 | 组件 | 版本 |
